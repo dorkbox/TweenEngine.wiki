@@ -2,7 +2,7 @@
 
 A Tween defines an interpolation that will modify one or many attribute(s) of an object during a specified time. This modification can be done **smoothly** and with **various effects** easily, this is the main purpose of Tweens !
 
-  * see the Tween.java **[source code](http://code.google.com/p/java-universal-tween-engine/source/browse/tween-engine-api/src/aurelienribon/tweenengine/Tween.java)**
+  * see the Tween.java **[source code](https://github.com/dorkbox/TweenEngine/blob/master/tween-engine-api/src/aurelienribon/tweenengine/Tween.java)**
 
 # Different tweens for different goals #
 
