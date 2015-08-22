@@ -1,14 +1,18 @@
-![http://www.aurelienribon.com/blog/wp-content/uploads/2012/05/tween-engine-big-logo.jpg](http://www.aurelienribon.com/blog/wp-content/uploads/2012/05/tween-engine-big-logo.jpg)
+![tween-engine-big-logo.jpg](tween-engine-big-logo.jpg)
+
+# Code license #
+Apache License 2.0
+
 
 # Check out the demo! #
 
   * [Android application](https://play.google.com/store/apps/details?id=aurelienribon.tweenengine.demo)
-  * [Desktop application](http://code.google.com/p/java-universal-tween-engine/downloads/detail?name=tween-engine-demo-6.3.0.zip)
+  * [Desktop application](https://github.com/dorkbox/TweenEngine/blob/master/examples/tween-engine-demo-6.3.0.zip)
   * [WebGL html5 page](http://www.aurelienribon.com/universal-tween-engine/gwt/demo.html) (requires a WebGL enabled browser)
 
 # Changelog #
 
-See the [Changelog](Changelog.md) page.
+See the [Changelog](Changelog) page.
 
 # Introduction #
 
@@ -106,12 +110,12 @@ A test executable can be found in the download section. Its source code, in the 
 # Get started and documentation index #
 
 Detailed documentation with code snippets and examples is available for the following topics:
-  * [Get started](GetStarted.md) --- A step-by-step example to get you started, with code
+  * [Get started](GetStarted) --- A step-by-step example to get you started, with code
 
-  * [The TweenAccessor interface](TweenAccessor.md) --- Know how to implement it
-  * [Tweens and options](Tween.md) --- See what are the possibilities
-  * [Timelines and options](Timeline.md) --- Learn how to build powerful sequences
-  * [Animating Android apps](AndroidUI.md) --- See how to use the TweenEngine with Android UIs
+  * [The TweenAccessor interface](TweenAccessor) --- Know how to implement it
+  * [Tweens and options](Tween) --- See what are the possibilities
+  * [Timelines and options](Timeline) --- Learn how to build powerful sequences
+  * [Animating Android apps](AndroidUI) --- See how to use the TweenEngine with Android UIs
 
 # Where can I ask for help? #
 
