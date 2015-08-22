@@ -1,6 +1,7 @@
 ![logo](https://raw.githubusercontent.com/dorkbox/TweenEngine/master/examples/tween-engine-big-logo.jpg)
 
 # Code license #
+By: aurelien.ribon
 Apache License 2.0
 
 
