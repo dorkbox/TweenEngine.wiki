@@ -1,4 +1,4 @@
-![http://www.aurelienribon.com/blog/wp-content/uploads/2012/05/tween-engine-big-logo.jpg](http://www.aurelienribon.com/blog/wp-content/uploads/2012/05/tween-engine-big-logo.jpg)
+![tween-engine-big-logo.jpg](tween-engine-big-logo.jpg)
 
 # Code license #
 Apache License 2.0
