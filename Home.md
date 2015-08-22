@@ -106,12 +106,12 @@ A test executable can be found in the download section. Its source code, in the 
 # Get started and documentation index #
 
 Detailed documentation with code snippets and examples is available for the following topics:
-  * [Get started](GetStarted.md) --- A step-by-step example to get you started, with code
+  * [Get started](GetStarted) --- A step-by-step example to get you started, with code
 
-  * [The TweenAccessor interface](TweenAccessor.md) --- Know how to implement it
-  * [Tweens and options](Tween.md) --- See what are the possibilities
-  * [Timelines and options](Timeline.md) --- Learn how to build powerful sequences
-  * [Animating Android apps](AndroidUI.md) --- See how to use the TweenEngine with Android UIs
+  * [The TweenAccessor interface](TweenAccessor) --- Know how to implement it
+  * [Tweens and options](Tween) --- See what are the possibilities
+  * [Timelines and options](Timeline) --- Learn how to build powerful sequences
+  * [Animating Android apps](AndroidUI) --- See how to use the TweenEngine with Android UIs
 
 # Where can I ask for help? #
 
