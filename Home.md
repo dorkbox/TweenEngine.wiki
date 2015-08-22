@@ -8,7 +8,7 @@
 
 # Changelog #
 
-See the [Changelog](Changelog.md) page.
+See the [Changelog](Changelog) page.
 
 # Introduction #
 
