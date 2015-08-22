@@ -2,7 +2,7 @@
 
 A Timeline can be used to sequence multiple tweens. They will be automatically delayed so they can be executed one after the other.
 
-  * See the Timeline.java **[source code](http://code.google.com/p/java-universal-tween-engine/source/browse/tween-engine-api/src/aurelienribon/tweenengine/Timeline.java)**
+  * See the Timeline.java **[source code](https://github.com/dorkbox/TweenEngine/blob/master/tween-engine-api/src/aurelienribon/tweenengine/Timeline.java)**
 
 # Using a Timeline #
 
