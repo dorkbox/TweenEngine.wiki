@@ -54,4 +54,4 @@ All you'll have to do to stop the animation thread when closing the application 
 
 I never tried the engine with anything else than games, but this solution should be working without any problem. If it is not the case, please report :)
 
-To get you started, asramzero contributed a nice project example: https://docs.google.com/open?id=0B8tFsMh6a8xISVhYb3FENXRaWEE
+To get you started, asramzero contributed a nice project example: https://github.com/dorkbox/TweenEngine/blob/master/examples/TweenEngineTestProject.zip
