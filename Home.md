@@ -1,4 +1,4 @@
-![tween-engine-big-logo.jpg](tween-engine-big-logo.jpg)
+![https://github.com/dorkbox/TweenEngine/wiki/tween-engine-big-logo.jpg](tween-engine-big-logo.jpg)
 
 # Code license #
 Apache License 2.0
