@@ -119,4 +119,4 @@ Detailed documentation with code snippets and examples is available for the foll
 http://www.aurelienribon.com/forum/viewforum.php?f=5
 
 Also, the following link will guide you to a discussion thread that started it all:
-http://www.badlogicgames.com/forum/viewtopic.php?f=17&t=494
+https://github.com/dorkbox/TweenEngine/blob/master/examples/TweenEngineTestProject.zip
