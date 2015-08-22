@@ -2,7 +2,7 @@
 
 The **TweenAccessor** interface lets you interpolate **any attribute** from **any object**. Just implement it as you want and register it to the engine.
 
-  * See the TweenAccessor.java **[source code](http://code.google.com/p/java-universal-tween-engine/source/browse/tween-engine-api/src/aurelienribon/tweenengine/TweenAccessor.java)**
+  * See the TweenAccessor.java **[source code](https://github.com/dorkbox/TweenEngine/blob/master/tween-engine-api/src/aurelienribon/tweenengine/TweenAccessor.java)**
 
 Here is the content of this interface (without the javadoc):
 
