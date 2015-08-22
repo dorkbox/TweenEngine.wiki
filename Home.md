@@ -1,5 +1,9 @@
 ![http://www.aurelienribon.com/blog/wp-content/uploads/2012/05/tween-engine-big-logo.jpg](http://www.aurelienribon.com/blog/wp-content/uploads/2012/05/tween-engine-big-logo.jpg)
 
+# Code license #
+Apache License 2.0
+
+
 # Check out the demo! #
 
   * [Android application](https://play.google.com/store/apps/details?id=aurelienribon.tweenengine.demo)
