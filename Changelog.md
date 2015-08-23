@@ -1,3 +1,8 @@
+7.0 (WIP)
+  * ! fixed a bug where yoyo animation was incorrect at end of animation
+  * ! code forked from original (abandoned) project
+  * ! applets + libGDX demo now working with current codebase
+
 6.3.3
   * ! fixed a bug allowing users to manipulate tweens/timelines when pooled,
   * ! fixed a bug in timeline preventing some tweens to start under special condition,
