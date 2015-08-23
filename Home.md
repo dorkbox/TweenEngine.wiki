@@ -14,11 +14,11 @@ by: Aurelien Ribon
   * ! fixed a bug where yoyo animation was incorrect at end of animation
   * Updated pool default capacities, added threadsafe(ish) error checking setting pool size
   * Changed pool implementation to a faster (for java) on. Will block when pool is empty.
-  * API CHANGE: Timeline/Tween.ensurePoolCapacity -> Timeline/Tween -> setPoolSize
-  * API CHANGE: Timeline/Tween .setCallback/.setCallbackTrigger changed.
-    * tween/timeline.addCallback(TweenCallback) - now supports multiple callbacks
-    * tween/timeline.clearCallbacks() - clears all callbacks
-    * TweenCallback.setTrigger(triggers) - change the triggers for a specific callback
+  * **API CHANGES**
+    * Timeline/Tween.ensurePoolCapacity(int) -> Timeline/Tween.setPoolSize(int)
+      * Tween/Timeline.addCallback(TweenCallback) - now supports multiple callbacks
+      * Tween/Timeline.clearCallbacks() - clears all callbacks
+      * TweenCallback.setTrigger(int) - change the triggers for a specific callback
   * code forked from original (abandoned) project
   * applets + libGDX demo now working with current codebase
 
