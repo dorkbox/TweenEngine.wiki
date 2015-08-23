@@ -1,5 +1,9 @@
 7.0 (WIP)
   * ! fixed a bug where yoyo animation was incorrect at end of animation
+  * API CHANGE: Timeline/Tween .setCallback/.setCallbackTrigger changed.
+    * tween/timeline.addCallback(TweenCallback) - now supports multiple callbacks
+    * tween/timeline.clearCallbacks() - clears all callbacks
+    * TweenCallback.setTrigger(triggers) - change the triggers for a specific callback
   * code forked from original (abandoned) project
   * applets + libGDX demo now working with current codebase
 
