@@ -4,22 +4,21 @@
 
 Apache License 2.0
 
-**Forked from JavaUniversalTweenEngine**
 
-by: Aurelien Ribon
- 
 # Changelog #
 
 7.0 (WIP)
   * ! fixed a bug where yoyo animation was incorrect at end of animation
-  * Updated pool default capacities, added threadsafe(ish) error checking setting pool size
+  * Updated pool default capacities, added threadsafe(ish) error checking for setting pool size
   * Changed pool implementation to a faster (for java) on. Will block when pool is empty.
   * **API CHANGES**
-    * Timeline/Tween.ensurePoolCapacity(int) -> Timeline/Tween.setPoolSize(int)
-      * Tween/Timeline.addCallback(TweenCallback) - now supports multiple callbacks
-      * Tween/Timeline.clearCallbacks() - clears all callbacks
-      * TweenCallback.setTrigger(int) - change the triggers for a specific callback
-  * code forked from original (abandoned) project
+    * ```Timeline/Tween.ensurePoolCapacity(int)``` -> ```Timeline/Tween.setPoolSize(int)```
+    * ```Tween/Timeline.addCallback(TweenCallback)``` - now supports multiple callbacks
+    * ```Tween/Timeline.clearCallbacks()``` - clears all callbacks
+    * ```TweenCallback.setTrigger(int)``` - change the triggers for a specific callback
+    * ```Tween/Timeline.*Yoyo()``` -> ```Tween/Timeline.*autoReverse()```
+  * code forked from original, abandoned project (JavaUniversalTweenEngine by Aurelien Ribon)
+  * code and javadoc cleanup & polish
   * applets + libGDX demo now working with current codebase
 
 6.3.3
