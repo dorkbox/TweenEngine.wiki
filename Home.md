@@ -20,6 +20,9 @@ Apache License 2.0
   * code forked from original, abandoned project (JavaUniversalTweenEngine by Aurelien Ribon)
   * code and javadoc cleanup & polish
   * applets + libGDX demo now working with current codebase
+  *  start/end events
+  *  built-in easing/waypoint functions are now enums (that still implement an interface, so they can be extended)
+     
 
 6.3.3
   * ! fixed a bug allowing users to manipulate tweens/timelines when pooled,
