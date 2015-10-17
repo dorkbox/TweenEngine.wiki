@@ -20,7 +20,8 @@ Apache License 2.0
   * code forked from original, abandoned project (JavaUniversalTweenEngine by Aurelien Ribon)
   * code and javadoc cleanup & polish
   * applets + libGDX demo now working with current codebase
-  *  start/end events
+  *  start/end events for notification when tween starts/stops
+  *  added light synchronization for thread visibility/publication (Tween.flushRead() & Tween.flushWrite())
   *  built-in easing/waypoint functions are now enums (that still implement an interface, so they can be extended)
      
 
