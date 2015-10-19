@@ -9,8 +9,8 @@ Apache License 2.0
 
 7.0 (WIP)
   * ! fixed a bug where yoyo animation was incorrect at end of animation
-  * Updated pool default capacities, added threadsafe(ish) error checking for setting pool size
-  * Changed pool implementation to a faster (for java) on. Will block when pool is empty.
+  * Updated pool default capacities, added threadsafe(ish) error checking for setting pool sizes
+  * Changed pool implementation to a faster (for java) one. Will block when pool is empty.
   * **API CHANGES**
     * ```Timeline/Tween.ensurePoolCapacity(int)``` -> ```Timeline/Tween.setPoolSize(int)```
     * ```Tween/Timeline.addCallback(TweenCallback)``` - now supports multiple callbacks
@@ -19,10 +19,15 @@ Apache License 2.0
     * ```Tween/Timeline.*Yoyo()``` -> ```Tween/Timeline.*autoReverse()```
   * code forked from original, abandoned project (JavaUniversalTweenEngine by Aurelien Ribon)
   * code and javadoc cleanup & polish
+  * engine implementation converted to uses a state machine for bare-minimum logic/updates
+  *  significantly reduced number of math operations and logic branching
   * applets + libGDX demo now working with current codebase
   *  start/end events for notification when tween starts/stops
   *  added light synchronization for thread visibility/publication (Tween.flushRead() & Tween.flushWrite())
   *  built-in easing/waypoint functions are now enums (that still implement an interface, so they can be extended)
+  * ```Tween/Timeline.setStart/EndCallback()```  - Adds callbacks to the start/end of an update cycle. Useful for synchronizing values on different threads (ie: an animation update thread and a render thread)
+ *  Added ```Tween.flushRead/Write``` - Enables a consistent lightweight (non-blocking) synchronization point for object visibility between multiple threads
+ * Tweens/Timelines can be added at any point in time (even after it has started)
      
 
 6.3.3
