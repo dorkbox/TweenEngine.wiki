@@ -28,6 +28,9 @@ Apache License 2.0
  * ```Tween/Timeline.setStart/EndCallback()```  - Adds callbacks to the start/end of an update cycle. Useful for synchronizing values on different threads (ie: an animation update thread and a render thread)
  *  Added ```Tween.flushRead/Write``` - Enables a consistent lightweight (non-blocking) synchronization point for object visibility between multiple threads
 
+ * added Tween/Manager.syncOnStart() to support a lightweight synchronization of data when the animation frame starts. You must call Tween.flushWrite() in the other thread, so the tween/timelines can be aware of the changes. This is only necessary to set on ONE tween/timeline/manager, as all threads and tween objects will be correct after this call is complete
+
+ * added Tween/Manager.syncOnEnd() to support a lightweight synchronization of data when the animation frame ends. You must call Tween.flushRead() in the other thread, before accessing the target object's values. This is only necessary to set on ONE tween/timeline/manager, as all threads and tween objects will be correct after this call is complete
 
      
 
