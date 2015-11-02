@@ -7,7 +7,7 @@ Apache License 2.0
 
 # Changelog #
 
-7.0 (WIP)
+7.0
   * code forked from original, abandoned project (JavaUniversalTweenEngine by Aurelien Ribon)
   * ! fixed a bug where yoyo animation was incorrect at end of animation
   * Updated pool default capacities, added threadsafe(ish) error checking for setting pool sizes
@@ -16,22 +16,21 @@ Apache License 2.0
   * engine implementation converted to uses a state machine for bare-minimum logic/updates
   *  significantly reduced number of math operations and logic branching
   * applets + libGDX demo now working with current codebase  
-  *  start/end events for notification when tween starts/stops
+  * Tweens/Timelines can be added at any point in time (even after it has started)  
+
   * **API CHANGES**
-    * ```Timeline/Tween.ensurePoolCapacity(int)``` -> ```Timeline/Tween.setPoolSize(int)```
-    * ```Tween/Timeline.addCallback(TweenCallback)``` - now supports multiple callbacks
-    * ```Tween/Timeline.clearCallbacks()``` - clears all callbacks
-    * ```TweenCallback.setTrigger(int)``` - change the triggers for a specific callback
-    * ```Tween/Timeline.*Yoyo()``` -> ```Tween/Timeline.*autoReverse()```
-    *  built-in easing/waypoint functions are now enums (that still implement an interface, so they can be extended)
- * Tweens/Timelines can be added at any point in time (even after it has started)
- * ```Tween/Timeline.setStart/EndCallback()```  - Adds callbacks to the start/end of an update cycle. Useful for synchronizing values on different threads (ie: an animation update thread and a render thread)
- *  Added ```Tween.flushRead/Write``` - Enables a consistent lightweight (non-blocking) synchronization point for object visibility between multiple threads
-
- * added Tween/Manager.syncOnStart() to support a lightweight synchronization of data when the animation frame starts. You must call Tween.flushWrite() in the other thread, so the tween/timelines can be aware of the changes. This is only necessary to set on ONE tween/timeline/manager, as all threads and tween objects will be correct after this call is complete
-
- * added Tween/Manager.syncOnEnd() to support a lightweight synchronization of data when the animation frame ends. You must call Tween.flushRead() in the other thread, before accessing the target object's values. This is only necessary to set on ONE tween/timeline/manager, as all threads and tween objects will be correct after this call is complete
-
+* built-in easing/waypoint functions are now enums
+* custom easing/waypoint functions can still implement an interface
+* ```Timeline/Tween.ensurePoolCapacity(int)``` -> ```Timeline/Tween.setPoolSize(int)```
+* ```Tween/Timeline.addCallback(TweenCallback)``` - now supports multiple callbacks
+* ```Tween/Timeline.clearCallbacks()``` - clears all callbacks
+* ```TweenCallback.setTrigger(int)``` - change the triggers for a specific callback
+* ```Tween/Timeline.*Yoyo()``` renamed ```Tween/Timeline.*autoReverse()```
+* ```Tween/Timeline.setStart/EndCallback()``` - Adds callbacks to the start/end of an update cycle. Useful for synchronizing values on different threads (ie: an animation update thread and a render thread)
+*  ```Tween.flushRead/Write``` - Enables a consistent lightweight (non-blocking) synchronization point for object visibility between multiple threads
+* ```Tween/Manager.syncOnStart()``` - to support a lightweight synchronization of data when the animation frame starts. You must call ```Tween.flushWrite()``` in the other thread, so the tween/timelines can be aware of the changes. This is only necessary to set on ONE tween/timeline/manager, as all threads and tween objects will be correct after this call is complete
+* ```Tween/Manager.syncOnEnd()``` - to support a lightweight synchronization of data when the animation frame ends. You must call ```Tween.flushRead()``` in the other thread, before accessing the target object's values. This is only necessary to set on ONE tween/timeline/manager, as all threads and tween objects will be correct after this call is complete
+* ```TweenManager.resetUpdateTime()``` - to reset the last time the tweenManager had "update" called. This is useful when the timer TweenManager.update() is called on, has been stopped for a while. This prevents the "first" update call to 'snap' to the target values because the delta update was so large.
      
 
 6.3.3
