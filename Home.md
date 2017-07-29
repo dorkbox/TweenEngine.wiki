@@ -6,7 +6,7 @@ Apache License 2.0
 # Changelog #
 8.0
   * Bug fixes
-  * Renamed tween.kill() -> tween.cancel()
+  * Renamed `tween.kill()` -> `tween.cancel()`
 
 7.0
   * code forked from original, abandoned project (JavaUniversalTweenEngine by Aurelien Ribon)
